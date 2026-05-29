@@ -1,0 +1,6 @@
+{
+  "name": "Planejador Financeiro Mensal",
+  "description": "Um aplicativo de tabela dinâmica para rastrear entradas e saídas financeiras ao longo de 30 dias com visualização em gráfico.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}

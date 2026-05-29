@@ -1,0 +1,8 @@
+{
+  "name": "planejador-financeiro-apk",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react",
+  "id": "c1f3b0a7"
+}
